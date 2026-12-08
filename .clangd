@@ -1,0 +1,7 @@
+# clangd 配置
+#
+# compile_commands.json 由 xmake 规则 plugin.compile_commands.autoupdate 自动
+# 生成到 build/ 下; clangd 的 "Ancestors" 查找策略只向上找, 所以这里显式指向。
+# 文件位置见 xmake.lua: add_rules("plugin.compile_commands.autoupdate", {outputdir = "build"})
+CompileFlags:
+  CompilationDatabase: build
